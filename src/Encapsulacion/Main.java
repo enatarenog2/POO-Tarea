@@ -9,6 +9,7 @@ public class Main {
 		//ejercicio3();
 		//ejercicio4();
 		//ejercicio5();
+		//ejercicio6();
 
 	}
 
@@ -74,6 +75,19 @@ public class Main {
 	}
 	//ejercicio 6
 	public static void ejercicio6() {
+		Calculadora.sumar(18, 60);
+		Calculadora.restar(25, 30);
+		Calculadora.multiplicar(56, 60);
+		Calculadora.dividir(30, 5);
+		Calculadora.dividir(0, 5);
+		Calculadora.dividir(30, 0);
+
+
+	}
+	
+	public static void ejercicio7() {
+		
+		
 		
 	}
 }
