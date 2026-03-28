@@ -10,6 +10,7 @@ public class Main {
 		//ejercicio4();
 		//ejercicio5();
 		//ejercicio6();
+		ejercicio7();
 
 	}
 
@@ -86,8 +87,22 @@ public class Main {
 	}
 	
 	public static void ejercicio7() {
-		
-		
-		
+		Fecha f1 = new Fecha(15, 3, 2024);
+		Fecha f2 = new Fecha(32, 5, 2023); 
+		Fecha f3 = new Fecha(10, 13, 2022); 
+
+		// Arreglo
+		Fecha[] fechas = {f1, f2, f3};
+
+		// Mostrar resultados
+		for (Fecha f : fechas) {
+		    System.out.println("\nFecha: " + f.getDia() + "/" + f.getMes() + "/" + f.getAnio());
+
+		    if (f.esValida()) {
+		        System.out.println("Fecha válida");
+		    } else {
+		        System.out.println("Fecha inválida");
+		    }
+		}
 	}
 }
